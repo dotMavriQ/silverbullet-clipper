@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="options">
+  <form id="form">
+    <label>Your SilverBullet address
+      <input id="address" type="url" required placeholder="https://notes.example.org">
+    </label>
+    <p class="hint">The address you open your space at. A multi-space server's space path is part of it, e.g. https://example.org/notes.</p>
+    <div class="row">
+      <label>Default folder <input id="folder" placeholder="(space root)"></label>
+      <label>Default tags <input id="tags" placeholder="clippings"></label>
+    </div>
+    <label>Name shown <input id="name" placeholder="your space's own name"></label>
+    <label class="check"><input type="checkbox" id="openAfterSave"> Open the note after saving</label>
+    <div class="actions"><span id="status" role="status"></span><button type="submit">Save</button></div>
+    <p id="found" class="found" hidden><img id="foundIcon" alt="" width="24" height="24"> <span id="foundText"></span></p>
+    <p class="hint">Notes are saved with the session you're signed in with in this Firefox. The add-on stores no password or token and sends nothing anywhere else.</p>
+  </form>
+  <script src="common.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

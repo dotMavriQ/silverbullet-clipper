@@ -1,0 +1,39 @@
+:root {
+  --bg: #282828; --bg1: #3c3836; --bg2: #504945; --fg: #ebdbb2; --fg4: #a89984;
+  --yellow: #fabd2f; --green: #b8bb26; --red: #fb4934; --aqua: #8ec07c;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 13px/1.4 system-ui, sans-serif; }
+body.popup { width: 520px; max-width: 100%; overflow-x: hidden; }
+label, input, textarea, .row > * { min-width: 0; }
+header { display: flex; align-items: center; gap: 8px; padding: 10px 12px; background: var(--bg1); font-weight: 600; }
+header a { margin-left: auto; color: var(--fg4); text-decoration: none; font-size: 16px; }
+header a:hover { color: var(--fg); }
+form { display: flex; flex-direction: column; gap: 8px; padding: 12px; }
+label { display: flex; flex-direction: column; gap: 3px; color: var(--fg4); font-size: 12px; flex: 1; }
+.row { display: flex; gap: 8px; }
+.toggles { gap: 4px 16px; flex-wrap: wrap; }
+label.check { flex-direction: row; align-items: center; gap: 6px; flex: none; color: var(--fg); }
+input, textarea { background: var(--bg1); color: var(--fg); border: 1px solid var(--bg2); border-radius: 4px; padding: 6px 8px; font: inherit; }
+input:focus, textarea:focus { outline: none; border-color: var(--yellow); }
+input[type=checkbox] { accent-color: var(--yellow); }
+textarea { height: 220px; resize: none; font: 12px/1.45 ui-monospace, "JetBrains Mono", monospace; }
+.hint { margin: 0; color: var(--fg4); font-size: 11px; overflow-wrap: anywhere; }
+#path { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.actions { display: flex; align-items: center; gap: 10px; }
+#status { flex: 1; min-width: 0; color: var(--fg4); font-size: 12px; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+#status.error { color: var(--red); }
+#status.ok a { color: var(--green); }
+#status a { color: var(--aqua); }
+button { background: var(--yellow); color: var(--bg); border: 0; border-radius: 4px; padding: 7px 14px; font: inherit; font-weight: 600; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+kbd { font: 10px ui-monospace, monospace; opacity: .7; margin-left: 4px; }
+body.options { padding: 4px 0; }
+body.options form { max-width: 560px; }
+#setup { padding: 16px 12px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+#setup p { margin: 0; }
+#logo { border-radius: 4px; }
+.found { display: flex; align-items: center; gap: 8px; margin: 0; color: var(--green); }
+.found img { border-radius: 4px; }

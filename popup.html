@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="popup">
+  <header>
+    <img id="logo" src="icons/icon-32.png" alt="" width="20" height="20">
+    <span id="heading">Clip to SilverBullet</span>
+    <a id="settings" href="#" title="Settings">⚙</a>
+  </header>
+
+  <div id="setup" hidden>
+    <p>Tell the clipper where your SilverBullet lives.</p>
+    <button id="setupBtn" type="button">Open settings</button>
+  </div>
+
+  <form id="form">
+    <label>Title <input id="title" required spellcheck="true"></label>
+    <div class="row">
+      <label>Folder <input id="folder" list="folders" placeholder="(space root)"></label>
+      <label>Tags <input id="tags" placeholder="clippings"></label>
+    </div>
+    <datalist id="folders"></datalist>
+    <div class="row toggles">
+      <label class="check" id="selWrap" hidden><input type="checkbox" id="selOnly"> Selection only</label>
+      <label class="check"><input type="checkbox" id="openAfter"> <span id="openAfterLabel">Open the note after saving</span></label>
+    </div>
+    <label>Note <textarea id="body" spellcheck="false"></textarea></label>
+    <p id="path" class="hint"></p>
+    <div class="actions">
+      <span id="status" role="status"></span>
+      <button id="save" type="submit" disabled>Save <kbd>Ctrl+Enter</kbd></button>
+    </div>
+  </form>
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

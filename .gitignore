@@ -1,0 +1,4 @@
+*.xpi
+web-ext-artifacts/
+.amo.env
+.amo-upload-uuid

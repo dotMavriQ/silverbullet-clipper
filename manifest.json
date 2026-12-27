@@ -1,0 +1,69 @@
+{
+  "manifest_version": 3,
+  "name": "Clipper for SilverBullet",
+  "version": "0.1.1",
+  "description": "Save web pages and selections to your SilverBullet space as clean Markdown notes, with your own space's name and icon.",
+  "homepage_url": "https://github.com/dotMavriQ/silverbullet-clipper",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "silverbullet-clipper@dotmavriq.life",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "contextMenus",
+    "notifications"
+  ],
+  "optional_host_permissions": [
+    "*://*/*"
+  ],
+  "background": {
+    "scripts": [
+      "common.js",
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_title": "Clip to SilverBullet",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Open the clipper"
+    },
+    "quick-clip": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      },
+      "description": "Save the page (or the selection) straight away"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  }
+}
